@@ -1,0 +1,1 @@
+The CAT model is implemented as a PLUGIN called "prediction" inside OSRM.
