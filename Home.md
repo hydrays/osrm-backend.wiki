@@ -1,0 +1,1 @@
+This is a project developed based on OSRM. The aim is to build a Cellular Automata Traffic (CAT) model on the edge-based graph imbedded in OSRM. This CAT model can be used to simulate and predict the traffic flow of a large city.
