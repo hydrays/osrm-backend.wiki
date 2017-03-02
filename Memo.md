@@ -12,10 +12,6 @@ Two things are outputted: (1) edge_data.id. (2) `const auto name_index = facade.
 
 In datafacade_base.hpp: `using EdgeData = contractor::QueryEdge::EdgeData;`
 
-**Map Matching**
-
-The actual function is in 'include/engine/routing_algorithms/map_matching.hpp` and `/src/engine/plugins/match.cpp`. In the later, the function `shortest_path` is called, and I think this is the place we should modify to let the Match Service to output edge id we need. I guess the information we need is already contained in `std::vector<InternalRouteResult> sub_routes(sub_matchings.size());`, and we just need to output the edge id (and road id?). This can be done by modifying the `match.cpp` file.
-
 In query_edge.hpp: 
 
     struct EdgeData
@@ -41,3 +37,8 @@ In query_edge.hpp:
     } data;
 
 **Path Data**
+
+
+**Map Matching**
+
+The actual function is in 'include/engine/routing_algorithms/map_matching.hpp` and `/src/engine/plugins/match.cpp`. In the later, the function `shortest_path` is called, and I think this is the place we should modify to let the Match Service to output edge id we need. I guess the information we need is already contained in `std::vector<InternalRouteResult> sub_routes(sub_matchings.size());`, and we just need to output the edge id (and road id?). This can be done by modifying the `match.cpp` file.
