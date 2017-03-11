@@ -7,25 +7,29 @@ All the write-file function call in Extractor module are as follows:
 Extractor模块中和写文件相关的全部函数调用如下所示：
 
 `Extractor::run`(src/extractor/extractor.cpp)   
-　--> `timestamp_out.write`  
-　--> `ExtractionContainers::PrepareData`　(src/extractor/extraction_containers.cpp)  
-　　--> `ExtractionContainers::WriteNodes`　(src/extractor/extraction_containers.cpp)  
-　　--> `ExtractionContainers::WriteEdges`　(src/extractor/extraction_containers.cpp)  
-　　--> `ExtractionContainers::WriteRestrictions`　(src/extractor/extraction_containers.cpp)  
-　　--> `ExtractionContainers::WriteCharData`　(src/extractor/extraction_containers.cpp)   
-　--> `Extractor::WriteProfileProperties`　(src/extractor/extractor.cpp)   
-　--> `Extractor::BuildEdgeExpandedGraph`　(src/extractor/extractor.cpp)   
-　　--> `EdgeBasedGraphFactory::Run`　(src/extractor/edge_based_graph_factory.cpp)  
-　　　--> `EdgeBasedGraphFactory::GenerateEdgeExpandedNodes`　(src/extractor/edge_based_graph_factory.cpp)  
-　　　--> `EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`　(src/extractor/edge_based_graph_factory.cpp)  
-　　--> `Extractor::WriteCompressedNodeBasedGraph`　(src/extractor/extractor.cpp)   
-　　--> `Extractor::WriteTurnLaneData`　(src/extractor/extractor.cpp)   
-　　--> `CompressedEdgeContainer::SerializeInternalVector`　(src/extractor/extractor.cpp)     
-　　--> `Extractor::WriteIntersectionClassificationData`　(src/extractor/extractor.cpp)   
-　--> `Extractor::BuildRTree`　(src/extractor/extractor.cpp)   
-　　--> `StaticRTree::StaticRTree(Constructor)`　(include/util/static_rtree.cpp)     
-　--> `Extractor::WriteNodeMapping`　(src/extractor/extractor.cpp)   
-　--> `Extractor::WriteEdgeBasedGraph`　(src/extractor/extractor.cpp) 
+　A--> `timestamp_out.write`  
+　A--> `ExtractionContainers::PrepareData`　(src/extractor/extraction_containers.cpp)  
+　　B--> `ExtractionContainers::WriteNodes`　(src/extractor/extraction_containers.cpp)  
+　　B--> `ExtractionContainers::WriteEdges`　(src/extractor/extraction_containers.cpp)  
+　　B--> `ExtractionContainers::WriteRestrictions`　(src/extractor/extraction_containers.cpp)  
+　　B--> `ExtractionContainers::WriteCharData`　(src/extractor/extraction_containers.cpp)   
+　A--> `Extractor::WriteProfileProperties`　(src/extractor/extractor.cpp)   
+　A--> `Extractor::BuildEdgeExpandedGraph`　(src/extractor/extractor.cpp)   
+　　B--> `EdgeBasedGraphFactory::Run`　(src/extractor/edge_based_graph_factory.cpp)  
+　　　C--> `EdgeBasedGraphFactory::GenerateEdgeExpandedNodes`　(src/extractor/edge_based_graph_factory.cpp)  
+　　　C--> `EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`　(src/extractor/edge_based_graph_factory.cpp)  
+　　B--> `Extractor::WriteCompressedNodeBasedGraph`　(src/extractor/extractor.cpp)   
+　　B--> `Extractor::WriteTurnLaneData`　(src/extractor/extractor.cpp)   
+　　B--> `CompressedEdgeContainer::SerializeInternalVector`　(src/extractor/extractor.cpp)     
+　　B--> `Extractor::WriteIntersectionClassificationData`　(src/extractor/extractor.cpp)   
+　A--> `Extractor::BuildRTree`　(src/extractor/extractor.cpp)   
+　　B--> `StaticRTree::StaticRTree(Constructor)`　(include/util/static_rtree.cpp)     
+　A--> `Extractor::WriteNodeMapping`　(src/extractor/extractor.cpp)   
+　A--> `Extractor::WriteEdgeBasedGraph`　(src/extractor/extractor.cpp) 
+
+Note that there are three hierarchies in the above graph. The **A hierarchy function** is called in `Extractor::run` directly, the **B hierarchy function** is called by A hierarchy function, the **C hierarchy function** is called by B hierarchy function.
+
+注意上图中有三个层次，**位于A层次的函数**直接被`Extractor::run`调用，**位于B层次的函数**被A层函数调用，**位于C层次的函数**被B层函数调用。
 
 By the way, all the output file names of Extractor module are defined in  struct ExtractorConfig(include/extractor/extractor_config.cpp).  
 
