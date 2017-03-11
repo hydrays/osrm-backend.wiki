@@ -35,7 +35,7 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |`.osrm`|`ExtractionContainers::WriteNodes`<br>`ExtractionContainers::WriteEdges`|output_file_name|
 |`.osrm`<br>`.restrictions`| `ExtractionContainers::WriteRestrictions`|restriction_file_name |
 |`.osrm.names`|`ExtractionContainers::WriteCharData`| names_file_name |
-|`.osrm`<br>`.properties`|`Extractor::WriteProfileProperties`|profile_properties_output_path|
+|`.osrm`<br>`.properties`|`Extractor::WriteProfileProperties`|profile_properties<br>_output_path|
 |`.osrm`<br>`.cnbg_to_ebg`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedNodes`|cnbg_ebg_mapping_path|
 |`.osrm.edges`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|edge_output_path|
 |`.osrm.tld`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_lane_data_file_name|
