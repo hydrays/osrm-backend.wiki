@@ -1,6 +1,10 @@
 In OSRM extractor module, the file `src/extractor/extractor.cpp` is the core file of this module. The function `Extractor::run` is the most important function. The **main processing procedure of extractor module** is in `Extractor::run ` function. Many function related to write files are called in `Extractor::run` function. 
 
-Some sample function call are as follows:  
+在OSRM的extractor模块中，文件`src/extractor/extractor.cpp`是这个模块的核心文件。函数`Extractor::run`是最重要的一个函数。**Extractor模块的主要处理过程**在`Extractor::run`函数中。许多和写文件相关的函数在`Extractor::run`中被调用。
+
+All the write-file function call in Extractor module are as follows:  
+
+Extractor模块中和写文件相关的全部函数调用如下所示：
 
 `Extractor::run`(src/extractor/extractor.cpp)   
 　　---> `timestamp_out.write`  
@@ -23,13 +27,19 @@ Some sample function call are as follows:
 　　---> `Extractor::WriteNodeMapping`　(src/extractor/extractor.cpp)   
 　　---> `Extractor::WriteEdgeBasedGraph`　(src/extractor/extractor.cpp) 
 
-By the way, most file name are defined in  struct ExtractorConfig(include/extractor/extractor_config.cpp).  
+By the way, all the output file names of Extractor module are defined in  struct ExtractorConfig(include/extractor/extractor_config.cpp).  
 
-[Watch the file name definitions](https://github.com/hydrays/osrm-backend/blob/test/include/extractor/extractor_config.hpp).The test branch has the newest file names.
+此外，Extractor模块中全部的输出文件名定义在ExtractorConfig结构体中。
 
-The relationship between **Extractor Function** and **Intermediate file** are in the following table.
+[Watch the file name definitions](https://github.com/hydrays/osrm-backend/blob/test/include/extractor/extractor_config.hpp).The test branch has the newest file names(the OSRM version of master branch is out of date).
 
-| File type | Extractor Function               |         file_name                                        |
+[查看文件名的定义](https://github.com/hydrays/osrm-backend/blob/test/include/extractor/extractor_config.hpp)。test分支有最新的文件名(master分支的OSRM版本较旧)。
+
+The relationship between **Extractor Function** and **Intermediate file** are in the following table. Each column represents file type, extrator function name and file path variable name(in project source code, in `extractor_config.hpp`)。 
+
+**Extrator函数**和**中间文件**的关系如下表所示。表的每一列类型依次为文件类型，Extractor函数名，文件路径变量名(源代码中的变量名,在`extractor_config.hpp`中)。
+
+| File type | Extractor Function Name               |         File Path Name                                        |
 |-----------|---------------------------------------|-------------------------------------------------|
 |`.osrm`<br>`.timestamp`|`Extractor::run`|timestamp_file_name|
 |`.osrm`|`ExtractionContainers::WriteNodes`<br>`ExtractionContainers::WriteEdges`|output_file_name|
