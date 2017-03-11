@@ -34,21 +34,21 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |`.osrm`<br>`.timestamp`|`Extractor::run`|timestamp_file_name|
 |`.osrm`|`ExtractionContainers::WriteNodes`<br>`ExtractionContainers::WriteEdges`|output_file_name|
 |`.osrm`<br>`.restrictions`| `ExtractionContainers::WriteRestrictions`|restriction_file_name |
-|`.osrm`<br>.names`|`ExtractionContainers::WriteCharData`| names_file_name |
-|`.osrm`<br>.properties`|`Extractor::WriteProfileProperties`|profile_properties_output_path|
-|`.osrm`<br>.cnbg_to_ebg`|`EdgeBasedGraphFactory::GenerateEdgeExpandedNodes`|cnbg_ebg_mapping_path|
-|`.osrm`<br>.edges`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|edge_output_path|
-|`.osrm`<br>.tld`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_lane_data_file_name|
-|`.osrm`<br>.edge_segment_lookup`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|edge_segment_lookup_path|
-|`.osrm`<br>.turn_weight_penalties`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_weight_penalties_path|
-|`.osrm`<br>.turn_duration_penalties_path`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_duration_penalties_path|
-|`.osrm`<br>.turn_penalties_index`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_penalties_index_path|
-|`.osrm`<br>.cnbg`|`Extractor::WriteCompressedNodeBasedGraph`|compressed_node_based_graph<br>_output_path|
-|`.osrm`<br>.tls`|`Extractor::WriteTurnLaneData`|turn_lane_descriptions_file_name|
-|`.osrm`<br>.geometry`|`CompressedEdgeContainer::SerializeInternalVector`|geometry_output_path|
-|`.osrm`<br>.icd`|`Extractor::WriteIntersectionClassificationData`|intersection_class_data_output_path|
-|`.osrm`<br>.ramIndex`|`StaticRTree::StaticRTree`|rtree_nodes_output_path|
-|`.osrm`<br>.fileIndex`|`StaticRTree::StaticRTree`|rtree_leafs_output_path|
-|`.osrm`.nodes`|`StaticRTree::StaticRTree`|rtree_nodes_output_path|
-|`.osrm`.nodes`|`Extractor::WriteNodeMapping`|node_output_path|
-|`.osrm`.ebg`|`Extractor::WriteEdgeBasedGraph`|edge_graph_output_path|
+|`.osrm`<br>`.names`|`ExtractionContainers::WriteCharData`| names_file_name |
+|`.osrm`<br>`.properties`|`Extractor::WriteProfileProperties`|profile_properties_output_path|
+|`.osrm`<br>`.cnbg_to_ebg`|`EdgeBasedGraphFactory::GenerateEdgeExpandedNodes`|cnbg_ebg_mapping_path|
+|`.osrm`<br>`.edges`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|edge_output_path|
+|`.osrm`<br>`.tld`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_lane_data_file_name|
+|`.osrm`<br>`.edge_segment_lookup`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|edge_segment_lookup_path|
+|`.osrm`<br>`.turn_weight_penalties`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_weight_penalties_path|
+|`.osrm`<br>`.turn_duration_penalties_path`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_duration_penalties_path|
+|`.osrm`<br>`.turn_penalties_index`|`EdgeBasedGraphFactory::GenerateEdgeExpandedEdges`|turn_penalties_index_path|
+|`.osrm`<br>`.cnbg`|`Extractor::WriteCompressedNodeBasedGraph`|compressed_node_based_graph<br>_output_path|
+|`.osrm`<br>`.tls`|`Extractor::WriteTurnLaneData`|turn_lane_descriptions_file_name|
+|`.osrm`<br>`.geometry`|`CompressedEdgeContainer::SerializeInternalVector`|geometry_output_path|
+|`.osrm`<br>`.icd`|`Extractor::WriteIntersectionClassificationData`|intersection_class_data_output_path|
+|`.osrm`<br>`.ramIndex`|`StaticRTree::StaticRTree`|rtree_nodes_output_path|
+|`.osrm`<br>`.fileIndex`|`StaticRTree::StaticRTree`|rtree_leafs_output_path|
+|`.osrm`<br>`.nodes`|`StaticRTree::StaticRTree`|rtree_nodes_output_path|
+|`.osrm`<br>`.nodes`|`Extractor::WriteNodeMapping`|node_output_path|
+|`.osrm`<br>`.ebg`|`Extractor::WriteEdgeBasedGraph`|edge_graph_output_path|
