@@ -17,5 +17,7 @@
 
 contractor.cpp只是读入compressed路网，然后调用graph_contractor.cpp对其进行处理。后者先对compressed路网进行预处理，包括移除一些重复的路段等，在此基础上构建ContactorGraph，这里用到的函数是contractor_graph = std::make_shared<ContractorGraph>(nodes,edges). 之后会对这个contractor_graph进行shortcutting，但暂时不用管它，我们可以先从std::make_shared<ContractorGraph>着手分析代码。
 
+我们可以模仿ContractorEdgeData建立一个自己用的数据结构SimulatorEdgeData，然后仿照程序构建一个using ContractorGraph = util::DynamicGraph<ContractorEdgeData>; （我们可以叫SimulatorGraph），似乎Graph的功能已经通过模板实现了，只要去用就行了。
+
 
 **实现路网上的交通流模型**
