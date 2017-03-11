@@ -41,7 +41,7 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |`.osrm.tld`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_lane_data<br>_file_name|
 |`.osrm`<br>`.edge_segment`<br>`_lookup`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|edge_segment<br>_lookup_path|
 |`.osrm`<br>`.turn_weight`<br>`_penalties`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_weight<br>_penalties_path|
-|`.osrm`<br>`.turn_duration`<br>`_penalties_path`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_duration_penalties_path|
+|`.osrm`<br>`.turn_duration`<br>`_penalties_path`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_duration<br>_penalties_path|
 |`.osrm`<br>`.turn_penalties`<br>`_index`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_penalties_index_path|
 |`.osrm.cnbg`|`Extractor`<br>`::WriteCompressedNodeBasedGraph`|compressed_node_based<br>_graph_output_path|
 |`.osrm.tls`|`Extractor::WriteTurnLaneData`|turn_lane<br>_descriptions_file_name|
