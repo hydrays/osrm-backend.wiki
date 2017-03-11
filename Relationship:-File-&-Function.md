@@ -38,9 +38,9 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |`.osrm`<br>`.properties`|`Extractor::WriteProfileProperties`|profile_properties<br>_output_path|
 |`.osrm`<br>`.cnbg_to_ebg`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedNodes`|cnbg_ebg_mapping_path|
 |`.osrm.edges`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|edge_output_path|
-|`.osrm.tld`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_lane_data_file_name|
-|`.osrm`<br>`.edge_segment`<br>`_lookup`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|edge_segment_lookup_path|
-|`.osrm`<br>`.turn_weight`<br>`_penalties`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_weight_penalties_path|
+|`.osrm.tld`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_lane_data<br>_file_name|
+|`.osrm`<br>`.edge_segment`<br>`_lookup`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|edge_segment<br>_lookup_path|
+|`.osrm`<br>`.turn_weight`<br>`_penalties`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_weight<br>_penalties_path|
 |`.osrm`<br>`.turn_duration`<br>`_penalties_path`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_duration_penalties_path|
 |`.osrm`<br>`.turn_penalties`<br>`_index`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_penalties_index_path|
 |`.osrm.cnbg`|`Extractor`<br>`::WriteCompressedNodeBasedGraph`|compressed_node_based<br>_graph_output_path|
