@@ -43,7 +43,7 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |`.osrm`<br>`.turn_weight`<br>`_penalties`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_weight_penalties_path|
 |`.osrm`<br>`.turn_duration`<br>`_penalties_path`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_duration_penalties_path|
 |`.osrm`<br>`.turn_penalties`<br>`_index`|`EdgeBasedGraphFactory`<br>`::GenerateEdgeExpandedEdges`|turn_penalties_index_path|
-|`.osrm.cnbg`|`Extractor`<br>`::WriteCompressedNodeBasedGraph`|compressed_node_based_graph<br>_output_path|
+|`.osrm.cnbg`|`Extractor`<br>`::WriteCompressedNodeBasedGraph`|compressed_node_based<br>_graph_output_path|
 |`.osrm.tls`|`Extractor::WriteTurnLaneData`|turn_lane_descriptions_file_name|
 |`.osrm.geometry`|`CompressedEdgeContainer`<br>`::SerializeInternalVector`|geometry_output_path|
 |`.osrm.icd`|`Extractor`<br>`::WriteIntersectionClassificationData`|intersection_class_data_output_path|
