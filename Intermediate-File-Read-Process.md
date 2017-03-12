@@ -30,7 +30,8 @@ In the initialization of variable *engine_*, it calls the constructor of **Engin
     {
         util::Log(logDEBUG) << "Using internal memory with algorithm " 
                             << algorithm::name<AlgorithmT>();
-        facade_provider = std::make_unique<ImmutableProvider<AlgorithmT>>(config.storage_config);
+        facade_provider = std::make_unique
+                             <ImmutableProvider<AlgorithmT>>(config.storage_config);
     }
 
 When *facade_provider* points to **WatchingProvider** variable, it will initialize a **DataWatchDog** type member variable.
