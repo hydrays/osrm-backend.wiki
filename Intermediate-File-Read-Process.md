@@ -12,9 +12,7 @@ This variable is a C++ smart point to **ServiceHandler** variable. When the prog
 
 这个变量是一个C++智能指针，它指向**ServiceHandler**类型的变量。当程序初始化ServiceHandler类型变量时，它会初始化该变量的成员变量**OSRM类型**的*routing_machine*。它有一个**EngineInterface**类型的成员变量叫做*engine_*。
 
-When initializing this member variable, the smart pointer points to a subclass of **EngineInterface** called **Engine**. The **Engine type** variable has a member variable called *facade_provider* which is **DatafacadeProvider** type. In OSRM project, [[datafacade]] is an important data structure which encapsulate data related to project. This structure is complex, so [[the interpretation will be show in detail in other page]]
-***
-.111
+When initializing this member variable, the smart pointer points to a subclass of **EngineInterface** called **Engine**. The **Engine type** variable has a member variable called *facade_provider* which is **DatafacadeProvider** type. In OSRM project, **datafacade** is an important data structure which encapsulate data related to project. This structure is complex, so > the interpretation will be show in detail in other page.
 
 当初始化这个成员变量时（engine_），智能指针指向**EngineInterface**的子类叫做**Engine**。**Engine**类型的变量有一个**DatafacadeProvider**类型的成员变量叫做*facade_provider*。在OSRM项目中，*datafacade*是一个重要的数据结构，它封装了项目相关的数据。datafacade这个结构很复杂，在其他页中会有该结构的详细解释。
 
