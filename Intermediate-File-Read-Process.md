@@ -22,12 +22,14 @@ In the initialization of variable *engine_*, it calls the constructor of **Engin
 
     if (config.use_shared_memory)
     {
-        util::Log(logDEBUG) << "Using shared memory with algorithm " << algorithm::name<AlgorithmT>();
+        util::Log(logDEBUG) << "Using shared memory with algorithm " 
+                            << algorithm::name<AlgorithmT>();
         facade_provider = std::make_unique<WatchingProvider<AlgorithmT>>();
     }
     else
     {
-        util::Log(logDEBUG) << "Using internal memory with algorithm " << algorithm::name<AlgorithmT>();
+        util::Log(logDEBUG) << "Using internal memory with algorithm " 
+                            << algorithm::name<AlgorithmT>();
         facade_provider = std::make_unique<ImmutableProvider<AlgorithmT>>(config.storage_config);
     }
 
