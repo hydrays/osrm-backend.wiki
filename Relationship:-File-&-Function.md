@@ -47,7 +47,7 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |-----------|---------------------------------------|-------------------------------------------------|
 |`.osrm`<br>`.timestamp`|`Extractor::run`|timestamp_file_name|
 |`.osrm`|`ExtractionContainers::WriteNodes`<br>`ExtractionContainers::WriteEdges`|output_file_name|
-|`.osrm`<br>`.restrictions`| `ExtractionContainers::WriteRestrictions`|restriction_file_name |
+|`.osrm`<br>`.restrictions`| `ExtractionContainers::`<br>`WriteRestrictions`|restriction_file_name |
 |`.osrm.names`|`ExtractionContainers::WriteCharData`| names_file_name |
 |`.osrm`<br>`.properties`|`Extractor::WriteProfileProperties`|profile_properties<br>_output_path|
 |`.osrm`<br>`.cnbg_to_ebg`|`EdgeBasedGraphFactory::`<br>`GenerateEdgeExpandedNodes`|cnbg_ebg<br>_mapping_path|
