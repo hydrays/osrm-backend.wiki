@@ -15,3 +15,10 @@ In the file `include/engine/phantom_node.hpp`,there is a struct called **Phantom
     EdgeWeight forward_duration_offset; // TODO: try to remove -> requires path unpacking changes
     EdgeWeight reverse_duration_offset; // TODO: try to remove -> requires path unpacking changes
     unsigned packed_geometry_id;
+
+It's hard to understand so many ids in this struct. I guess the attributes' meaning of **PhantomNode** is as follows.
+| Attribute | Meaning |
+|-----------|---------|
+|forward_segment_id|the forward node-based graph way id ?|
+|reverse_segment_id|the reverse node-based graph way id ?|
+|name_id|the name of the road segment?|    
