@@ -15,6 +15,20 @@ In the file `include/engine/phantom_node.hpp`,there is a struct called **Phantom
     EdgeWeight forward_duration_offset; // TODO: try to remove -> requires path unpacking changes
     EdgeWeight reverse_duration_offset; // TODO: try to remove -> requires path unpacking changes
     unsigned packed_geometry_id;
+    struct ComponentType
+    {
+        std::uint32_t id : 31;
+        std::uint32_t is_tiny : 1;
+    } component;
+    static_assert(sizeof(ComponentType) == 4, "ComponentType needs to be 4 bytes big");
+
+    util::Coordinate location;
+    util::Coordinate input_location;
+    unsigned short fwd_segment_position;
+    // note 4 bits would suffice for each,
+    // but the saved byte would be padding anyway
+    extractor::TravelMode forward_travel_mode;
+    extractor::TravelMode backward_travel_mode;
 
 It's hard to understand so many ids in this struct. I guess the attributes' meaning of **PhantomNode** is as follows.
 
@@ -28,7 +42,13 @@ It's hard to understand so many ids in this struct. I guess the attributes' mean
 |forward_weight_offset|?|
 |reverse_weight_offset|?|
 |forward_duration|the running time of the segment? not know the speed.|
-|reverse_duration||
+|reverse_duration|?|
 |forward_duration_offset|?|
 |reverse_duration_offset|?|
-|packed_geometry_id|| 
+|packed_geometry_id||
+|component||
+|location||
+|input_location||
+|fwd_segment_position||
+|forward_travel_mode|| 
+|backward_travel_mode||
