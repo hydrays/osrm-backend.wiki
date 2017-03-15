@@ -52,3 +52,17 @@ It's hard to understand so many ids in this struct. I guess the attributes' mean
 |fwd_segment_position||
 |forward_travel_mode|| 
 |backward_travel_mode||
+
+
+## SubMatching
+In the file `include/engine/map_matching/sub_matching.hpp`, There are four attributes in struct **SubMatching**.
+
+    std::vector<PhantomNode> nodes;
+    std::vector<unsigned> indices;
+    std::vector<unsigned> alternatives_count;
+    double confidence;
+
+
+
+
+
