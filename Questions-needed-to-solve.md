@@ -22,4 +22,13 @@ It's hard to understand so many ids in this struct. I guess the attributes' mean
 |-----------|---------|
 |forward_segment_id|the forward node-based graph way id ?|
 |reverse_segment_id|the reverse node-based graph way id ?|
-|name_id|the name of the road segment?|    
+|name_id|the name of the road segment?|
+|forward_weight|? don't know the meaning of weight|
+|reverse_weight|?|
+|forward_weight_offset|?|
+|reverse_weight_offset|?|
+|forward_duration|the running time of the segment? not know the speed.|
+|reverse_duration||
+|forward_duration_offset|?|
+|reverse_duration_offset|?|
+|packed_geometry_id|| 
