@@ -1,0 +1,4 @@
+In OSRM project, it uses a design pattern called facade to encapsulate the data such as edge_based graph infomation, r-tree indexing-search structure,etc.
+
+So it's important to understand the content of datafacade.
+
