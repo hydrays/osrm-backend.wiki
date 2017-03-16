@@ -66,5 +66,14 @@ In the file `include/engine/map_matching/sub_matching.hpp`, There are four attri
     };
 
 
+## RouteLeg & LegGeometry
+RouteLeg and LegGeometry struct are used in the function **MakeRoute** of file `include/engine/api/route_api.hpp`. The struct definition is as follows.
 
-
+	struct RouteLeg
+	{
+	    double distance;
+	    double duration;
+	    double weight;
+	    std::string summary;
+	    std::vector<RouteStep> steps;
+	};
