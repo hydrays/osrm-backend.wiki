@@ -2,3 +2,6 @@ In OSRM project, it uses a design pattern called facade to encapsulate the data 
 
 So it's important to understand the content of datafacade.
 
+The **mapping between file-read and memory block** is interpreted in other pages.
+
+## GetNameForID
