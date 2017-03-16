@@ -88,7 +88,7 @@ RouteLeg and LegGeometry struct are used in the function **MakeRoute** of file `
 
 
 ## InternalRouteResult
-The definition of InternalRouteResult struct is as follows.
+The definition of **InternalRouteResult struct** is as follows.
 
     struct InternalRouteResult
     {
