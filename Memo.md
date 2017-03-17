@@ -44,7 +44,7 @@ In query_edge.hpp:
 The actual function is in `include/engine/routing_algorithms/map_matching.hpp` and `/src/engine/plugins/match.cpp`. In the later, the function `shortest_path` is called, and I think this is the place we should modify to let the Match Service to output edge id we need. I guess the information we need is already contained in `std::vector<InternalRouteResult> sub_routes(sub_matchings.size());`, and we just need to output the edge id (and road id?). This can be done by modifying the `match.cpp` file.
 
 
-** Phantom Node **
+**Phantom Node**
 
 下面函数中的参数data属于struct EdgeBasedNode，其forward_segment_id和reverse_segment_id传递给了phantom node.
 
