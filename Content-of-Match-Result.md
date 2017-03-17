@@ -6,5 +6,6 @@ The Match result consists of two parts: **matching** and **tracepoints**. The fu
 
 | code variable | json structure |
 |---------------|----------------|
-| sub_matchings | sub_routes     |
+| sub_matchings |result["matching"]|
+| sub_routes    |result["tracepoints"]|
 
