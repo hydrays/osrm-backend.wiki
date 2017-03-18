@@ -22,6 +22,7 @@ Extractor模块中和写文件相关的全部函数调用如下所示：
 　　B--> `Extractor::WriteTurnLaneData`　(src/extractor/extractor.cpp)   
 　　B--> `CompressedEdgeContainer::SerializeInternalVector`　(src/extractor/extractor.cpp)     
 　　B--> `Extractor::WriteIntersectionClassificationData`　(src/extractor/extractor.cpp)   
+　A--> `util::serializeVector`　(src/extractor/extractor.cpp)   
 　A--> `Extractor::BuildRTree`　(src/extractor/extractor.cpp)   
 　　B--> `StaticRTree::StaticRTree(Constructor)`　(include/util/static_rtree.cpp)     
 　A--> `Extractor::WriteNodeMapping`　(src/extractor/extractor.cpp)   
@@ -61,8 +62,8 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |`.osrm.tls`|`Extractor::WriteTurnLaneData`|turn_lane<br>_descriptions_file_name|
 |`.osrm.geometry`|`CompressedEdgeContainer::`<br>`SerializeInternalVector`|geometry_output_path|
 |`.osrm.icd`|`Extractor::`<br>`WriteIntersectionClassificationData`|intersection_class<br>_data_output_path|
+|`.osrm.enw`|`util::serializeVector`|edge_based_node_weights_output_path|
 |`.osrm.ramIndex`|`StaticRTree::StaticRTree`|rtree_nodes_output_path|
 |`.osrm.fileIndex`|`StaticRTree::StaticRTree`|rtree_leafs_output_path|
-|`.osrm.nodes`|`StaticRTree::StaticRTree`|rtree_nodes_output_path|
 |`.osrm.nodes`|`Extractor::WriteNodeMapping`|node_output_path|
 |`.osrm.ebg`|`Extractor::WriteEdgeBasedGraph`|edge_graph_output_path|
