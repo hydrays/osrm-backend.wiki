@@ -13,6 +13,12 @@ In this project, the topology structure of road network is saved in the r-tree s
 
 http://www.cs.uml.edu/~cchen/580-S06/reading/KF94.pdf
 
+http://repository.cmu.edu/cgi/viewcontent.cgi?article=1586&context=compsci
+
+//[1] "On Packing R-Trees"; I. Kamel, C. Faloutsos; 1993; DOI: 10.1145/170088.170403
+//[2] "Nearest Neighbor Queries", N. Roussopulos et al; 1995; DOI: 10.1145/223784.223794
+//[3] "Distance Browsing in Spatial Databases"; G. Hjaltason, H. Samet; 1999; ACM Trans. DB Sys
+
 ***
 
 Then, I'll make some notes about this paper.
