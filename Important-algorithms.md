@@ -10,6 +10,9 @@ In OSRM project, map-matching algorithm is used to map the GPS coordinates onto 
 In this project, the topology structure of road network is saved in the r-tree structure. Here is the paper which introduced the principle of r-tree structure. 
 
 [R-Trees - A Dynamic Index Structure for Spatial Searching](http://www.cs.uml.edu/~cchen/580-S06/reading/Gut84.pdf)
+
+http://www.cs.uml.edu/~cchen/580-S06/reading/KF94.pdf
+
 ***
 
 Then, I'll make some notes about this paper.
