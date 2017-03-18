@@ -62,7 +62,7 @@ The relationship between **Extractor Function** and **Intermediate file** are in
 |`.osrm.tls`|`Extractor::WriteTurnLaneData`|turn_lane<br>_descriptions_file_name|
 |`.osrm.geometry`|`CompressedEdgeContainer::`<br>`SerializeInternalVector`|geometry_output_path|
 |`.osrm.icd`|`Extractor::`<br>`WriteIntersectionClassificationData`|intersection_class<br>_data_output_path|
-|`.osrm.enw`|`util::serializeVector`|edge_based_node_weights<br>_output_path|
+|`.osrm.enw`|`util::serializeVector`|edge_based_node<br>_weights_output_path|
 |`.osrm.ramIndex`|`StaticRTree::StaticRTree`|rtree_nodes_output_path|
 |`.osrm.fileIndex`|`StaticRTree::StaticRTree`|rtree_leafs_output_path|
 |`.osrm.nodes`|`Extractor::WriteNodeMapping`|node_output_path|
