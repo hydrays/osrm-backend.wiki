@@ -4,3 +4,5 @@
 ## Dynamic Graph
 
 ## Contract Graph
+
+## Query Graph
