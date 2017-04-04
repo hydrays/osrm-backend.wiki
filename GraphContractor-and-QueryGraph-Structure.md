@@ -7,7 +7,7 @@ The contract process in the constructor of **GraphContractor** is a process whic
 
 - **remove eigen-loops** (self-loop edge)
 - **remove parallel edges**, when there are several edges between the same source and target node, then we choose the forward_edge and reverse_edge with the minimum edge_data weight, edge_data duration.
-- when the forward_edge weight equals reverse_edge weight, **merge the directed edges into bidirectional edge**. 
+- **merge the directed edges into bidirectional edge** when the forward_edge weight equals reverse_edge weight.
 - Otherwise, **insert separate edges** into origin edge_based_edge list.
 
 
